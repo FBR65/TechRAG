@@ -127,3 +127,14 @@ uv run roe ingest ROE_*.pdf          # -> 50 chunks, 263 entities, 213 facts
 uv run roe query "What is the purpose of ROE?"
 # Audit: evidence_coverage=0.6, n_chunks=4, n_facts=10, n_nodes=24, n_edges=17
 ```
+
+## Licence
+MIT
+
+
+## Note of Thanks
+
+Inspiration to this System is the Articel:
+
+RAGraph Ontological Engine (ROE): Building a Hybrid Ontology-Driven Retrieval Engine for Technical Manuals - Andrea Belvedere
+
