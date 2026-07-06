@@ -1,4 +1,4 @@
-# ROE - RAGraph Ontological Engine
+# 𝐓𝐞𝐜𝐡𝐑𝐀𝐆 𝐚 ROE - RAGraph Ontological Engine
 
 A hybrid, ontology-driven retrieval engine for technical documentation.
 Rather than fetching only semantically similar chunks like classic RAG, ROE
